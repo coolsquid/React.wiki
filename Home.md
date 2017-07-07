@@ -1,6 +1,6 @@
 Welcome to the React wiki!
 
-React is a Minecraft mod that allows the user to execute configurable actions whenever an event occurs. React uses the [HOCON](https://github.com/typesafehub/config/blob/master/HOCON.md) format for its configuration files. A script/configuration looks like this:
+React is a Minecraft mod that allows the user to execute configurable actions whenever an event occurs. React uses the [HOCON](HOCON) format for its configuration files. A script/configuration looks like this:
 
 	dimension_travel=[
 		{
