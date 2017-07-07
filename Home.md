@@ -41,7 +41,7 @@ The configuration consists of 6 main parts: the events, the actions, the targets
 		min_xp_level=10
 	}
 
-Target filters get all the targets from the target type, and remove the ones which don't match the specified filters. A list of target filters may be found [here](Targets#filters).
+Target filters get all the targets from the target type, and remove the ones which don't match the specified filters. A list of target filters may be found [here](Components/Targets#target-filters).
 
 Another important concept is _conditions_. Conditions are used to prevent an action from being executed if certain conditions have not been met.
 
