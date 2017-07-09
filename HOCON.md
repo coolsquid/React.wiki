@@ -3,4 +3,6 @@ HOCON (Human-Optimized Config Object Notation) is the configuration format used 
 
 HOCON is a superset of JSON, which means that all JSON is also valid HOCON. You can also use something in between, for example `{ "abc"=xyz }`, `"abc"=xyz`, and `abc=xyz` are all interpreted the same way.
 
+If you plan to write sizable configurations, it is recommended that you use a proper text editor with HOCON support.
+
 Extensive documentation for HOCON may be found [here](https://github.com/typesafehub/config/blob/master/HOCON.md).
