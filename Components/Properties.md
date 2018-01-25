@@ -2,14 +2,14 @@ Properties, or target properties, are dynamic strings that can be inserted into 
 
 Example:
 
-  animal_tame=[
-    {
-      action=send_chat
-      parameters {
-        message="%%%tamer.name%%% tamed a %%%mob.name%%%!" # e.g. "CoolSquid tamed Wolf!"
-      }
-    }
-  ]
+	animal_tame=[
+		{
+			action=send_chat
+			parameters {
+				message="%%%tamer.name%%% tamed a %%%mob.name%%%!" # e.g. "CoolSquid tamed Wolf!"
+			}
+		}
+	]
 
 ## Properties
 ### For mob targets
