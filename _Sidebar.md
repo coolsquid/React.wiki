@@ -6,6 +6,6 @@
 - [[Actions]]
 - [[Conditions]]
 - [[Events]]
-  [[Properties]]
+- [[Properties]]
 - [[Targets]]
 - [Target filters](Targets#target-filters)
