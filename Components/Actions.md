@@ -15,3 +15,10 @@ Parameters are provided after the action name.
 - set_position requires x, y, z (numbers, can be relative to the current position by using ~)
 - cancel
 - log requires message (string, whatever you want to log)
+- server_command (runs on the server) requires command (string, the command to execute, e.g. "give %%%player.uuid%%% minecraft:diamond")
+- command (runs on the client) requires command (string, the command to execute, e.g. "give %%%player.uuid%%% minecraft:diamond")
+- explode requires flames (boolean, whether to spawn fire with the explosion), x, y, z (numbers, can be relative to the current position by using ~)
+- set_block requires block (string, e.g. "minecraft:stone"), x, y, z (numbers, can be relative to the current position by using ~), and optionally meta (number).
+- destroy_block requires x, y, z (numbers, can be relative to the current position by using ~), drop (boolean, whether to drop the block as an item).
+- spawn_mob requires mob_type (string, e.g. "minecraft:spider"), x, y, z (numbers, can be relative to the current position by using ~), drop (boolean, whether to drop the block as an item).
+- spawn_item requires item (string, e.g. "minecraft:diamond"), x, y, z (numbers, can be relative to the current position by using ~), drop (boolean, whether to drop the block as an item), and optionally nbt (TODO: elaborate on this).
